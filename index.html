@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. [Teacher's Name] - Medical Education</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Light blue-gray background */
+            color: #333;
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <!-- Navigation Bar -->
+    <nav class="bg-white shadow-md py-4 px-4 sm:px-6 lg:px-8 rounded-b-lg">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-blue-700">Dr. [Teacher's Name]</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="text-gray-700 hover:text-blue-600 font-medium transition duration-200">Home</a>
+                <a href="#about" class="text-gray-700 hover:text-blue-600 font-medium transition duration-200">About</a>
+                <a href="#courses" class="text-gray-700 hover:text-blue-600 font-medium transition duration-200">Courses</a>
+                <a href="#testimonials" class="text-gray-700 hover:text-blue-600 font-medium transition duration-200">Testimonials</a>
+                <a href="#contact" class="text-gray-700 hover:text-blue-600 font-medium transition duration-200">Contact</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-gray-700 hover:text-blue-600 focus:outline-none" aria-label="Toggle navigation">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+        <!-- Mobile Menu (hidden by default) -->
+        <div class="md:hidden mt-4 space-y-2" id="mobile-menu">
+            <a href="#home" class="block text-gray-700 hover:bg-blue-50 px-3 py-2 rounded-md transition duration-200">Home</a>
+            <a href="#about" class="block text-gray-700 hover:bg-blue-50 px-3 py-2 rounded-md transition duration-200">About</a>
+            <a href="#courses" class="block text-gray-700 hover:bg-blue-50 px-3 py-2 rounded-md transition duration-200">Courses</a>
+            <a href="#testimonials" class="block text-gray-700 hover:bg-blue-50 px-3 py-2 rounded-md transition duration-200">Testimonials</a>
+            <a href="#contact" class="block text-gray-700 hover:bg-blue-50 px-3 py-2 rounded-md transition duration-200">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-20 px-4 sm:px-6 lg:px-8 shadow-lg rounded-b-3xl">
+        <div class="max-w-7xl mx-auto text-center">
+            <img src="https://placehold.co/150x150/FFFFFF/000000?text=Dr." alt="Dr. [Teacher's Name]" class="rounded-full w-32 h-32 mx-auto mb-6 border-4 border-white shadow-lg">
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-4 leading-tight">
+                Empowering the Next Generation of Medical Professionals
+            </h1>
+            <p class="text-lg sm:text-xl lg:text-2xl mb-8 opacity-90">
+                Specialized classes for MBBS students and practicing doctors.
+            </p>
+            <a href="#courses" class="inline-block bg-white text-blue-700 hover:bg-blue-100 font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 ease-in-out transform hover:scale-105">
+                Explore Courses
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-6 text-gray-800">
+                About Dr. [Teacher's Name]
+            </h2>
+            <div class="flex flex-col md:flex-row items-center md:space-x-8">
+                <div class="md:w-1/3 mb-6 md:mb-0">
+                    <img src="https://placehold.co/400x400/ADD8E6/000000?text=Dr.+Profile" alt="Dr. Profile" class="rounded-lg shadow-md w-full h-auto">
+                </div>
+                <div class="md:w-2/3 text-left">
+                    <p class="text-lg text-gray-600 leading-relaxed mb-4">
+                        Dr. [Teacher's Name] is a highly respected medical professional with over [X] years of experience in [mention specialty, e.g., Cardiology, General Medicine, Anatomy]. Passionate about education, Dr. [Teacher's Name] has dedicated [Y] years to teaching and mentoring aspiring and practicing doctors.
+                    </p>
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        With a focus on practical knowledge, critical thinking, and exam preparation, Dr. [Teacher's Name]'s classes are designed to provide a deep understanding of complex medical concepts, ensuring students are well-equipped for their academic and professional journeys.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="bg-blue-50 py-16 px-4 sm:px-6 lg:px-8 rounded-t-3xl">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-12 text-gray-800">
+                Our Specialized Medical Courses
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Course Type 1: For MBBS Students -->
+                <div class="bg-white rounded-xl shadow-lg p-8 transform transition duration-300 hover:scale-105 hover:shadow-xl">
+                    <h3 class="text-2xl font-semibold mb-4 text-blue-700">For MBBS Students</h3>
+                    <p class="text-gray-600 mb-4">
+                        Comprehensive courses tailored for MBBS students covering core subjects, clinical correlations, and exam-oriented preparation. Focus areas include:
+                    </p>
+                    <ul class="list-disc list-inside text-gray-600 space-y-2 mb-6">
+                        <li>Anatomy & Physiology Deep Dives</li>
+                        <li>Pathology & Pharmacology Essentials</li>
+                        <li>Clinical Case Discussions</li>
+                        <li>Exam Strategy & Revision</li>
+                    </ul>
+                    <a href="#contact" class="inline-block bg-blue-600 text-white hover:bg-blue-700 font-bold py-2 px-6 rounded-full transition duration-200">Learn More</a>
+                </div>
+
+                <!-- Course Type 2: For Practicing Doctors -->
+                <div class="bg-white rounded-xl shadow-lg p-8 transform transition duration-300 hover:scale-105 hover:shadow-xl">
+                    <h3 class="text-2xl font-semibold mb-4 text-blue-700">For Practicing Doctors</h3>
+                    <p class="text-gray-600 mb-4">
+                        Advanced modules and refresher courses designed to enhance the knowledge and skills of practicing doctors, keeping them updated with the latest medical advancements. Topics include:
+                    </p>
+                    <ul class="list-disc list-inside text-gray-600 space-y-2 mb-6">
+                        <li>Advanced Diagnostics & Management</li>
+                        <li>Recent Advances in [Specific Field, e.g., Oncology]</li>
+                        <li>Evidence-Based Medicine Workshops</li>
+                        <li>Clinical Problem-Solving</li>
+                    </ul>
+                    <a href="#contact" class="inline-block bg-blue-600 text-white hover:bg-blue-700 font-bold py-2 px-6 rounded-full transition duration-200">Enroll Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-12 text-gray-800">
+                What Our Students Say
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <p class="text-gray-700 italic mb-4">"Dr. [Teacher's Name]'s classes transformed my understanding of complex medical topics. Highly recommend for any MBBS student!"</p>
+                    <p class="font-semibold text-blue-600">- Student Name, MBBS</p>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <p class="text-gray-700 italic mb-4">"The advanced modules for doctors were incredibly insightful. I've been able to apply the knowledge directly in my practice."</p>
+                    <p class="font-semibold text-blue-600">- Dr. [Doctor's Name], General Practitioner</p>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <p class="text-gray-700 italic mb-4">"Excellent teaching style and very approachable. Dr. [Teacher's Name] makes learning enjoyable and effective."</p>
+                    <p class="font-semibold text-blue-600">- Student Name, MBBS</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-blue-700 text-white py-16 px-4 sm:px-6 lg:px-8 text-center rounded-t-3xl shadow-inner">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-4">Get in Touch</h2>
+            <p class="text-lg mb-8 opacity-90">
+                Have questions or ready to enroll? Contact us today!
+            </p>
+            <div class="space-y-4">
+                <p class="text-xl">Email: <a href="mailto:info@medicalteacher.com" class="text-blue-200 hover:underline">info@medicalteacher.com</a></p>
+                <p class="text-xl">Phone: <a href="tel:+1234567890" class="text-blue-200 hover:underline">+1 (234) 567-890</a></p>
+                <p class="text-xl">Address: [Your Address/Clinic Name Here]</p>
+            </div>
+            <a href="mailto:info@medicalteacher.com" class="inline-block bg-white text-blue-700 hover:bg-blue-100 font-bold py-3 px-8 rounded-full shadow-lg mt-8 transition duration-300 ease-in-out transform hover:scale-105">
+                Send an Email
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8 px-4 sm:px-6 lg:px-8 text-center rounded-t-lg">
+        <p>&copy; 2025 Dr. [Teacher's Name] Medical Education. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // JavaScript for mobile menu toggle
+        document.querySelector('button[aria-label="Toggle navigation"]').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
